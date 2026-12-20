@@ -30,15 +30,11 @@
           <img class="preview z-depth-1 rounded" src="{{ entry.preview }}">
         {% else %}
           {% assign entry_path = entry.preview | prepend: '/assets/img/publication_preview/' %}
-          {% comment %}
-            sizes names the largest variant on purpose: medium-zoom never enlarges past the loaded file,
-            so with the 200px display width the browser fetched the 480px file and the zoomed preview stayed small.
-          {% endcomment %}
           {%
             include figure.liquid
             loading="eager"
             path=entry_path
-            sizes = "1400px"
+            sizes = "200px"
             class="preview z-depth-1 rounded"
             zoomable=true
             alt=entry.preview
