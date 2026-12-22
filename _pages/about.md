@@ -15,7 +15,7 @@ profile:
     <p>East Lansing, MI 48824, U.S.A.</p>
 
 news: true # includes a list of news items
-selected_papers: true # includes a list of papers marked as "selected={true}"
+selected_papers: true # show all publications on the homepage
 social: true # includes social icons at the bottom of the page
 ---
 
